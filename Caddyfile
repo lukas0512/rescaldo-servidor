@@ -23,7 +23,7 @@
 	# Celular: texturas e modelos leves (até 512px) de /m/, gerados por extra/mobile.sh.
 	@mob {
 		header_regexp ua User-Agent (?i)(iphone|ipod|android|mobile)
-		path /art/* /models/* /textures/*
+		path *.hdr
 		file /m{path}
 	}
 	# Celular que ainda guarda as texturas pesadas antigas: limpa o cache uma vez só (cookie rleve).

@@ -1,10 +1,17 @@
 #!/bin/bash
-# Gera cópias leves (texturas até 512px) para celular em site/m/. O Caddy entrega
-# essas cópias quando o navegador é de celular. Usa cache em extra/cache-m.
+# Cópias leves para celular em site/m/. O Caddy entrega os céus .hdr leves no celular.
+# Se o build do jogo já trouxe site/m (cópias da Engenharia), só acrescenta os céus
+# .hdr que faltam, sem tocar no resto. Senão, gera tudo (texturas até 512px).
+# Usa cache em extra/cache-m.
 set -e
 cd "$(dirname "$0")/.."
 C=extra/cache-m; GT=extra/node_modules/.bin/gltf-transform
-find site/art site/models site/textures -type f \( -name '*.jpg' -o -name '*.png' -o -name '*.glb' -o -name '*.hdr' \) | while read -r f; do
+if [ -d site/m ]; then
+  TIPOS=(-name '*.hdr'); MODO=acrescentar
+else
+  TIPOS=(-name '*.jpg' -o -name '*.png' -o -name '*.glb' -o -name '*.hdr'); MODO=tudo
+fi
+find site/art site/models site/textures -type f \( "${TIPOS[@]}" \) | while read -r f; do
   rel=${f#site/}; out="$C/$rel"
   if [ ! -f "$out" ] || [ "$f" -nt "$out" ]; then
     mkdir -p "$(dirname "$out")"
@@ -14,5 +21,8 @@ find site/art site/models site/textures -type f \( -name '*.jpg' -o -name '*.png
       *) node extra/reduzir.mjs "$f" "$out" 2>/dev/null || cp "$f" "$out" ;;
     esac
   fi
+  if [ "$MODO" = acrescentar ] && [ ! -f "site/m/$rel" ]; then
+    mkdir -p "$(dirname "site/m/$rel")"; cp "$out" "site/m/$rel"
+  fi
 done
-rm -rf site/m && mkdir -p site/m && rsync -a "$C/" site/m/
+if [ "$MODO" = tudo ]; then mkdir -p site/m && rsync -a "$C/" site/m/; fi
