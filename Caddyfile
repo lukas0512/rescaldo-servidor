@@ -5,6 +5,17 @@
 }
 :{$WEB_PORT} {
 	encode zstd gzip
+	# Só os avisos de diagnóstico (/diag) vão para o log; o resto fica de fora.
+	@semlog not path /diag
+	log_skip @semlog
+	log {
+		output stdout
+		format json
+	}
+	@diag path /diag
+	handle @diag {
+		respond 204
+	}
 	@game path /api/* /socket.io/*
 	handle @game {
 		reverse_proxy 127.0.0.1:3001
@@ -15,7 +26,7 @@
 		header @versioned Cache-Control "public, max-age=31536000, immutable"
 		@art path /art/* /models/* /textures/* /audio/* /basis/*
 		header @art Cache-Control "public, max-age=86400"
-		@index path / /index.html
+		@index path / /index.html /diag.js
 		header @index Cache-Control "no-cache"
 		file_server {
 			precompressed gzip
