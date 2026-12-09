@@ -1,0 +1,1 @@
+radio-ponte-boat.glb: modelo original do Rescaldo, gerado por scripts/blender/radio_boat.py (letras da placa desenhadas no próprio script). Sem material de terceiros, sem texturas.

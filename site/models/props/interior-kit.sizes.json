@@ -1,0 +1,257 @@
+{
+ "escada_lance": {
+  "size": [
+   1.2,
+   3.0,
+   3.3
+  ],
+  "centre": [
+   0.0,
+   1.5,
+   -1.65
+  ],
+  "triangles": 628,
+  "walk": {
+   "rise": 3.0,
+   "risers": 12,
+   "tread": 0.3,
+   "run": 3.3,
+   "width": 1.2,
+   "climbs_towards": "-Z"
+  }
+ },
+ "patamar": {
+  "size": [
+   2.4,
+   0.25,
+   1.3
+  ],
+  "centre": [
+   0.0,
+   -0.12,
+   -0.65
+  ],
+  "triangles": 44
+ },
+ "guarda_corpo": {
+  "size": [
+   1.2,
+   1.0,
+   0.06
+  ],
+  "centre": [
+   0.0,
+   0.5,
+   -0.0
+  ],
+  "triangles": 136
+ },
+ "armario": {
+  "size": [
+   1.0,
+   2.0,
+   0.6
+  ],
+  "centre": [
+   0.0,
+   1.0,
+   -0.0
+  ],
+  "triangles": 424
+ },
+ "estante": {
+  "size": [
+   1.2,
+   1.8,
+   0.4
+  ],
+  "centre": [
+   0.0,
+   0.9,
+   -0.0
+  ],
+  "triangles": 664
+ },
+ "mesa": {
+  "size": [
+   1.4,
+   0.76,
+   0.8
+  ],
+  "centre": [
+   0.0,
+   0.38,
+   -0.0
+  ],
+  "triangles": 484
+ },
+ "cama": {
+  "size": [
+   0.95,
+   0.5,
+   2.0
+  ],
+  "centre": [
+   0.0,
+   0.25,
+   -0.0
+  ],
+  "triangles": 332
+ },
+ "sofa": {
+  "size": [
+   2.0,
+   0.86,
+   0.9
+  ],
+  "centre": [
+   0.0,
+   0.43,
+   -0.0
+  ],
+  "triangles": 424
+ },
+ "balcao": {
+  "size": [
+   2.0,
+   0.9,
+   0.6
+  ],
+  "centre": [
+   0.0,
+   0.45,
+   -0.0
+  ],
+  "triangles": 316
+ },
+ "geladeira": {
+  "size": [
+   0.7,
+   1.8,
+   0.7
+  ],
+  "centre": [
+   0.0,
+   0.9,
+   -0.0
+  ],
+  "triangles": 240
+ },
+ "armario_aco": {
+  "size": [
+   0.9,
+   1.9,
+   0.5
+  ],
+  "centre": [
+   0.0,
+   0.95,
+   -0.0
+  ],
+  "triangles": 460
+ },
+ "bancada": {
+  "size": [
+   2.0,
+   0.9,
+   0.8
+  ],
+  "centre": [
+   0.0,
+   0.45,
+   -0.0
+  ],
+  "triangles": 532
+ },
+ "escrivaninha": {
+  "size": [
+   1.2,
+   0.76,
+   0.6
+  ],
+  "centre": [
+   0.0,
+   0.38,
+   -0.0
+  ],
+  "triangles": 248
+ },
+ "arquivo": {
+  "size": [
+   0.5,
+   1.3,
+   0.6
+  ],
+  "centre": [
+   0.0,
+   0.65,
+   -0.0
+  ],
+  "triangles": 316
+ },
+ "cadeira": {
+  "size": [
+   0.44,
+   0.92,
+   0.42
+  ],
+  "centre": [
+   0.0,
+   0.46,
+   -0.0
+  ],
+  "triangles": 308
+ },
+ "caixote": {
+  "size": [
+   0.7,
+   0.7,
+   0.71
+  ],
+  "centre": [
+   0.0,
+   0.35,
+   -0.0
+  ],
+  "triangles": 804
+ },
+ "caixas": {
+  "size": [
+   1.05,
+   0.62,
+   0.61
+  ],
+  "centre": [
+   0.04,
+   0.31,
+   0.08
+  ],
+  "triangles": 180
+ },
+ "entulho_pequeno": {
+  "size": [
+   1.05,
+   0.25,
+   1.05
+  ],
+  "centre": [
+   0.13,
+   0.09,
+   -0.05
+  ],
+  "triangles": 1244
+ },
+ "entulho_grande": {
+  "size": [
+   2.04,
+   0.31,
+   2.14
+  ],
+  "centre": [
+   -0.1,
+   0.1,
+   -0.02
+  ],
+  "triangles": 3212
+ }
+}

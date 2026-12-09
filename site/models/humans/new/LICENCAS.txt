@@ -1,0 +1,4 @@
+Bonecos novos (sobreviventes, Vane e zumbis), gerados por scripts/blender/characters.py.
+Corpo, esqueleto, peles, cabelos, olhos, dentes e roupas: MakeHuman / MPFB 2, assets CC0
+(domínio público; o cabeçalho de cada .mhclo usado foi conferido). O MPFB em si (GPL) é só a ferramenta
+de criação e não vai para o jogo. Pinturas de sujeira, ferimentos e rasgos, mochilas e acessórios: originais.

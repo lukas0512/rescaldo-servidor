@@ -1,0 +1,2 @@
+smg.glb, dmr.glb: modelos originais do Rescaldo, gerados por scripts/blender/weapons.py.
+Sem material de terceiros, sem marcas, sem texturas.

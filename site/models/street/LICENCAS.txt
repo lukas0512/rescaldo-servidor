@@ -1,0 +1,1 @@
+street.glb: modelos originais do Rescaldo, gerados por scripts/blender/street.py. Sem material de terceiros, sem texturas.

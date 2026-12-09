@@ -1,0 +1,24 @@
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+:{$WEB_PORT} {
+	encode zstd gzip
+	@game path /api/* /socket.io/*
+	handle @game {
+		reverse_proxy 127.0.0.1:3001
+	}
+	handle {
+		root * /app/site
+		@versioned path /assets/*
+		header @versioned Cache-Control "public, max-age=31536000, immutable"
+		@art path /art/* /models/* /textures/* /audio/* /basis/*
+		header @art Cache-Control "public, max-age=86400"
+		@index path / /index.html
+		header @index Cache-Control "no-cache"
+		file_server {
+			precompressed gzip
+		}
+	}
+}

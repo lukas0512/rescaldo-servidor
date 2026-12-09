@@ -1,0 +1,1 @@
+Melhorias do acampamento (barricade, antenna, workshop, boat): modelos originais, gerados por scripts/blender/camp.py. Sem texturas nem material de terceiros.

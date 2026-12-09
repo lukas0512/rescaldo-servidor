@@ -1,0 +1,13 @@
+{
+  "license": "CC0 1.0 (public domain dedication) for every file in this folder",
+  "downloaded": "2026-11-13, approved by the owner",
+  "sources": [
+    { "files": ["pistol-*.mp3", "rifle-*.mp3", "rifle-bolt.mp3", "shotgun-1.mp3"], "from": "sounds.zip (cz.wav = CZ-52 pistol, mosin.wav = Mosin-Nagant bolt-action rifle, shotty.wav)", "page": "https://opengameart.org/content/gunshot-sounds", "license": "CC0" },
+    { "files": ["groan-1..4.mp3"], "from": "undead-moans.zip", "page": "https://opengameart.org/node/81246", "license": "CC0" },
+    { "files": ["groan-5..6.mp3", "shriek-1..2.mp3"], "from": "zombienoises.zip", "page": "https://opengameart.org/content/zombie-noises-and-moans", "license": "CC0" },
+    { "files": ["shriek-3..10.mp3"], "from": "zombies.zip", "page": "https://opengameart.org/content/zombies-sound-pack", "license": "CC0" },
+    { "files": ["step-*.mp3"], "from": "[kdd]DifferentSteps_0.zip", "page": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud", "license": "CC0" },
+    { "files": ["splash_*.mp3", "paper_*.mp3", "wooden_*.mp3", "metal_*.mp3"], "from": "100-CC0-SFX_0.zip", "page": "https://opengameart.org/content/100-cc0-sfx", "license": "CC0" }
+  ],
+  "processing": "ffmpeg: each shot or call cut from the recording with its echo tail, short fades, mono 44.1 kHz, loudness-normalised to -18 LUFS with a limiter at -2 dBFS, MP3 112 kbps"
+}

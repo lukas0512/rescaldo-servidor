@@ -1,0 +1,2 @@
+Todos os GLB desta pasta: modelos originais do Rescaldo, gerados por scripts/blender/planalto.py.
+Sem material de terceiros, sem texturas.
