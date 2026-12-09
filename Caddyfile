@@ -20,8 +20,18 @@
 	handle @game {
 		reverse_proxy 127.0.0.1:3001
 	}
+	# Celular: texturas e modelos leves (até 512px) de /m/, gerados por extra/mobile.sh.
+	@mob {
+		header_regexp ua User-Agent (?i)(iphone|ipod|android|mobile)
+		path /art/* /models/* /textures/*
+		file /m{path}
+	}
 	handle {
 		root * /app/site
+		rewrite @mob /m{path}
+		header /art/* Vary User-Agent
+		header /models/* Vary User-Agent
+		header /textures/* Vary User-Agent
 		@versioned path /assets/*
 		header @versioned Cache-Control "public, max-age=31536000, immutable"
 		@art path /art/* /models/* /textures/* /audio/* /basis/*
