@@ -26,8 +26,16 @@
 		path /art/* /models/* /textures/*
 		file /m{path}
 	}
+	# Celular que ainda guarda as texturas pesadas antigas: limpa o cache uma vez só (cookie rleve).
+	@limpar {
+		header_regexp ua2 User-Agent (?i)(iphone|ipod|android|mobile)
+		path / /index.html
+		not header_regexp ck Cookie rleve=1
+	}
 	handle {
 		root * /app/site
+		header @limpar Clear-Site-Data "\"cache\""
+		header @limpar +Set-Cookie "rleve=1; Max-Age=31536000; Path=/; SameSite=Lax; Secure"
 		rewrite @mob /m{path}
 		header /art/* Vary User-Agent
 		header /models/* Vary User-Agent
