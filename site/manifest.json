@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "Rescaldo",
+  "short_name": "Rescaldo",
+  "description": "Jogo de sobrevivência no Vale do Cinzeiro.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./?navegador=1&origem=icone",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#121110",
+  "theme_color": "#0b0e12",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

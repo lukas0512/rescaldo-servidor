@@ -1,0 +1,1 @@
+Desenhos próprios (Arte 3D), gerados por scripts/blender/icones.mjs. Sem material de terceiros; uso livre dentro do projeto Rescaldo.

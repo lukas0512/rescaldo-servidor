@@ -1,4 +1,10 @@
 <!doctype html><html lang="pt-BR"><head><script src="/diag.js"></script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0e12"><title>Rescaldo</title>
+<!-- Celular como aplicativo: o ícone da tela inicial abre em tela cheia, deitado, sem as barras do navegador. Sem service worker: nada do jogo é guardado por fora do cache normal. -->
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Rescaldo">
 <style>
   html,body{margin:0;background:#07090b}
   #boot{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(28px,7vw,120px) 9vh;box-sizing:border-box;background:radial-gradient(ellipse at 70% 30%,#1a1c1d 0%,#07090b 70%);color:#e9e3d4;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;transition:opacity .8s}
@@ -10,7 +16,7 @@
   #boot .bar i{display:block;height:100%;width:0;background:#d0a45e;transition:width .3s}
   #boot .tip{max-width:520px;min-height:3.2em;color:#8f897b;line-height:1.6;transition:opacity .5s}
   #boot .tip b{color:#e9e3d4;font-weight:600}
-</style>  <script type="module" crossorigin src="/assets/index-UHWvdPOI.js"></script>
+</style>  <script type="module" crossorigin src="/assets/index-B07Nb-Ay.js"></script>
 </head><body>
 <div id="boot" role="status" aria-live="polite"><div class="kicker">Vale do Cinzeiro</div><div class="logo">RES<span>CALDO</span></div><div class="bar"><i></i></div><div class="tip"></div></div>
 <canvas id="game"></canvas><div id="ui"></div></body></html>

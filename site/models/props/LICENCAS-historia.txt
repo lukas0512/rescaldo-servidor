@@ -1,0 +1,1 @@
+historia.glb: obra própria do projeto (scripts/blender/historia.py), formas e letras próprias, sem material de terceiros.

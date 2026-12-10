@@ -825,7 +825,8 @@
       "file": "pine_tree_01/twig.png",
       "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_tree_01/pine_tree_01_twig_diff_1k.png",
       "bytes": 3208228,
-      "sha256": "d02c031de64b8ad671f3dd0da19870fa4783d912ae6674aeab0702871deeaeaa"
+      "sha256": "d02c031de64b8ad671f3dd0da19870fa4783d912ae6674aeab0702871deeaeaa",
+      "note": "Converted 2026-12-10 from 16-bit to 8-bit RGBA PNG to save 2.1 MB; bytes and sha256 describe the original download."
     },
     {
       "file": "pine_tree_01/alpha.png",

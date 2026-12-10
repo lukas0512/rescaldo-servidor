@@ -1,0 +1,1 @@
+Kit de fachada e meio-fio: formas próprias (Arte 3D), geradas por scripts/blender/facade_kit.py. Sem material de terceiros.
