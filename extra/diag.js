@@ -8,6 +8,7 @@
 //                      ficou10   uma vez, quando a sessão chega a 10 min visíveis
 //                      voltou    visita seguinte, 30 min ou mais depois da anterior
 //                      voltou10  igual, de quem já teve uma sessão de 10 min  (número-chave: códigos "a" distintos)
+// Todo aviso leva também  de=<grupo>  quando a pessoa chegou por um link com ?de=<grupo> (ex.: amigos, qa, carga).
 //                      marco     o jogo chama window.rescaldoMarco(nome, detalhe): mundo, tiro, vane, busca, abate...
 (function () {
   var t0 = Date.now(), sent = 0, id = Math.random().toString(36).slice(2, 8);
@@ -17,6 +18,12 @@
   var desde = m.u ? Math.round((t0 - m.u) / 60000) : -1; // minutos desde a visita anterior (-1 = primeira)
   var ja10 = m.d10 || 0;                                  // sessões anteriores que passaram de 10 min
   m.n = (m.n || 0) + 1; m.u = t0;
+  // Origem do convite: quem abre o link com ?de=amigos fica nesse grupo (guardado no aparelho), para separar
+  // o teste com amigos das visitas da equipe (?de=qa) e dos testes automáticos (?de=carga). Só letras, números e hífen.
+  try {
+    var de = (/[?&]de=([^&#]*)/.exec(location.search) || [])[1];
+    if (de) m.de = decodeURIComponent(de).toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 16);
+  } catch (e) {}
   function guardar() { try { localStorage.setItem(LS, JSON.stringify(m)); } catch (e) {} }
   guardar();
   try { performance.setResourceTimingBufferSize(5000); } catch (e) {}
@@ -39,7 +46,7 @@
     cont[ev] = (cont[ev] || 0) + 1;
     if (lim[ev] && cont[ev] > lim[ev]) return;
     if (sent++ > 420) return;
-    var q = 'id=' + id + '&a=' + m.a + '&t=' + Math.round((Date.now() - t0) / 1000) + '&ev=' + encodeURIComponent(ev) +
+    var q = 'id=' + id + '&a=' + m.a + (m.de ? '&de=' + m.de : '') + '&t=' + Math.round((Date.now() - t0) / 1000) + '&ev=' + encodeURIComponent(ev) +
       '&d=' + encodeURIComponent(String(data || '').slice(0, 700));
     try { navigator.sendBeacon ? navigator.sendBeacon('/diag?' + q) : fetch('/diag?' + q, { keepalive: true }); } catch (e) {}
   }

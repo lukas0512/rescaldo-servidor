@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 const codigo = fs.readFileSync(new URL('./diag.js', import.meta.url), 'utf8');
 
-function visita(guardado, { inicioMs, segundos, fps = 60, escondeAos = -1, marcos = [], erros = 0 }) {
+function visita(guardado, { inicioMs, segundos, fps = 60, escondeAos = -1, marcos = [], erros = 0, busca = '' }) {
   let agora = inicioMs; const avisos = []; const intervalos = []; let rafFila = []; const ouvintes = {};
   const doc = {
     visibilityState: 'visible',
@@ -14,7 +14,7 @@ function visita(guardado, { inicioMs, segundos, fps = 60, escondeAos = -1, marco
   };
   class DataFalsa extends Date { constructor(...a) { a.length ? super(...a) : super(agora); } static now() { return agora; } }
   const caixa = {
-    document: doc, Date: DataFalsa, Math, JSON, String, encodeURIComponent,
+    document: doc, location: { search: busca }, Date: DataFalsa, Math, JSON, String, encodeURIComponent,
     navigator: { userAgent: 'Teste/1.0 (iPhone)', maxTouchPoints: 5, sendBeacon: (u) => { avisos.push(u); return true; } },
     screen: { width: 393, height: 852 }, devicePixelRatio: 3, innerWidth: 844, innerHeight: 390,
     localStorage: { getItem: (k) => (k in guardado ? guardado[k] : null), setItem: (k, v) => { guardado[k] = String(v); } },
@@ -35,7 +35,7 @@ function visita(guardado, { inicioMs, segundos, fps = 60, escondeAos = -1, marco
     for (const it of intervalos) while (it.vivo && it.prox <= agora) { it.prox += it.ms; it.f(); }
   }
   (ouvintes.pagehide || []).forEach((f) => f());
-  return avisos.map((u) => { const p = new URLSearchParams(u.split('?')[1]); return { id: p.get('id'), a: p.get('a'), t: +p.get('t'), ev: p.get('ev'), d: p.get('d') }; });
+  return avisos.map((u) => { const p = new URLSearchParams(u.split('?')[1]); return { id: p.get('id'), a: p.get('a'), de: p.get('de'), t: +p.get('t'), ev: p.get('ev'), d: p.get('d') }; });
 }
 const so = (l, ev) => l.filter((x) => x.ev === ev);
 const T = Date.UTC(2026, 11, 10, 18, 0, 0);
@@ -88,4 +88,15 @@ assert.equal(so(semLS, 'min').length, 1);
 // 8) Erro repetido 500 vezes: só 30 vão ao log e os avisos de minuto continuam.
 const r1 = visita({}, { inicioMs: T, segundos: 11 * 60, erros: 500 });
 assert.equal(so(r1, 'erro').length, 30); assert.equal(so(r1, 'min').length, 11); assert.equal(so(r1, 'ficou10').length, 1);
-console.log('diag.js: 8 cenários ok,', v1.length, 'avisos numa sessão de 11 min');
+
+// 9) Grupo do convite: ?de=amigos marca todos os avisos, fica guardado para a visita seguinte (sem o parâmetro),
+//    e texto estranho no parâmetro é limpo. Sem parâmetro, nenhum aviso leva grupo.
+const amigo = {};
+const g1 = visita(amigo, { inicioMs: T, segundos: 11 * 60, busca: '?navegador=1&de=amigos' });
+assert.ok(g1.length > 10 && g1.every((x) => x.de === 'amigos'));
+const g2 = visita(amigo, { inicioMs: T + 26 * 3600000, segundos: 61 });
+assert.equal(so(g2, 'voltou10').length, 1); assert.ok(g2.every((x) => x.de === 'amigos'));
+const g3 = visita({}, { inicioMs: T, segundos: 5, busca: '?de=A%20b%3Cc%3E%26x-1' });
+assert.ok(g3.every((x) => x.de === 'abcx-1'));
+assert.ok(v1.every((x) => x.de === null));
+console.log('diag.js: 9 cenários ok,', v1.length, 'avisos numa sessão de 11 min');
