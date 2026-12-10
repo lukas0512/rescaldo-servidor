@@ -8,12 +8,25 @@
 	# Só os avisos de diagnóstico (/diag) vão para o log; o resto fica de fora.
 	@semlog not path /diag
 	log_skip @semlog
+	# O log guarda só o que serve para medir: hora, endereço do aviso e país. Sem IP, cookie nem outros cabeçalhos.
 	log {
 		output stdout
-		format json
+		format filter {
+			wrap json
+			fields {
+				request>remote_ip delete
+				request>remote_port delete
+				request>client_ip delete
+				request>headers delete
+				request>tls delete
+				resp_headers delete
+				user_id delete
+			}
+		}
 	}
 	@diag path /diag
 	handle @diag {
+		log_append pais {header.Cf-Ipcountry}
 		respond 204
 	}
 	@game path /api/* /socket.io/*
