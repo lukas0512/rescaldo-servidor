@@ -1,4 +1,11 @@
 <!doctype html><html lang="pt-BR"><head><script src="/diag.js"></script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0e12"><title>Rescaldo</title>
+<meta name="description" content="Jogo de sobrevivência em primeira pessoa, no navegador e de graça. A cinza cai, os cinzentos andam, e um barco chega no sétimo dia.">
+<link rel="canonical" href="https://rescaldo.onrender.com/">
+<!-- Cartão que o WhatsApp, o Instagram, o Discord e o X mostram quando alguém manda o link. O endereço da imagem tem de ser completo. -->
+<meta property="og:type" content="website"><meta property="og:site_name" content="Rescaldo"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://rescaldo.onrender.com/">
+<meta property="og:title" content="Rescaldo: sobreviva sete dias"><meta property="og:description" content="Sobrevivência em primeira pessoa, no navegador e de graça. O barco chega no sétimo dia. E você?">
+<meta property="og:image" content="https://rescaldo.onrender.com/capa/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sobrevivente de casaco de bombeiro numa rua coberta de cinza, com vultos ao longe">
+<meta name="twitter:card" content="summary_large_image">
 <!-- Celular como aplicativo: o ícone da tela inicial abre em tela cheia, deitado, sem as barras do navegador. Sem service worker: nada do jogo é guardado por fora do cache normal. -->
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg">
@@ -7,7 +14,11 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Rescaldo">
 <style>
   html,body{margin:0;background:#07090b}
-  #boot{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(28px,7vw,120px) 9vh;box-sizing:border-box;background:radial-gradient(ellipse at 70% 30%,#1a1c1d 0%,#07090b 70%);color:#e9e3d4;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;transition:opacity .8s}
+  #boot{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(28px,7vw,120px) 9vh;box-sizing:border-box;background:#07090b;overflow:hidden;color:#e9e3d4;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;transition:opacity .8s}
+  #boot::before{content:"";position:absolute;inset:-3%;z-index:-1;background:linear-gradient(90deg,rgba(7,9,11,.86) 0%,rgba(7,9,11,.35) 48%,rgba(7,9,11,0) 72%),linear-gradient(0deg,rgba(7,9,11,.8) 0%,rgba(7,9,11,0) 46%),url(/capa/abertura.webp) 70% 50%/cover no-repeat;filter:brightness(1.18);animation:boot-aprox 40s ease-out both}
+  @keyframes boot-aprox{from{transform:scale(1)}to{transform:scale(1.07)}}
+  @media (max-width:960px),(pointer:coarse){#boot::before{background-image:linear-gradient(90deg,rgba(7,9,11,.86) 0%,rgba(7,9,11,.35) 48%,rgba(7,9,11,0) 72%),linear-gradient(0deg,rgba(7,9,11,.8) 0%,rgba(7,9,11,0) 46%),url(/capa/abertura-cel.webp)}}
+  @media (prefers-reduced-motion:reduce){#boot::before{animation:none}}
   #boot.done{opacity:0;pointer-events:none}
   #boot .logo{font:700 clamp(54px,8vw,96px)/.86 "DIN Condensed","Avenir Next Condensed","Bahnschrift","Arial Narrow",sans-serif;letter-spacing:.06em}
   #boot .logo span{color:#d0a45e}
@@ -16,7 +27,7 @@
   #boot .bar i{display:block;height:100%;width:0;background:#d0a45e;transition:width .3s}
   #boot .tip{max-width:520px;min-height:3.2em;color:#8f897b;line-height:1.6;transition:opacity .5s}
   #boot .tip b{color:#e9e3d4;font-weight:600}
-</style>  <script type="module" crossorigin src="/assets/index-B07Nb-Ay.js"></script>
+</style>  <script type="module" crossorigin src="/assets/index-CehRsLYP.js"></script>
 </head><body>
 <div id="boot" role="status" aria-live="polite"><div class="kicker">Vale do Cinzeiro</div><div class="logo">RES<span>CALDO</span></div><div class="bar"><i></i></div><div class="tip"></div></div>
 <canvas id="game"></canvas><div id="ui"></div></body></html>
