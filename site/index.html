@@ -19,7 +19,7 @@
   @keyframes boot-aprox{from{transform:scale(1)}to{transform:scale(1.07)}}
   @media (max-width:960px),(pointer:coarse){#boot::before{background-image:linear-gradient(90deg,rgba(7,9,11,.86) 0%,rgba(7,9,11,.35) 48%,rgba(7,9,11,0) 72%),linear-gradient(0deg,rgba(7,9,11,.8) 0%,rgba(7,9,11,0) 46%),url(/capa/abertura-cel.webp)}}
   @media (prefers-reduced-motion:reduce){#boot::before{animation:none}}
-  /* Celular: o menu aparece antes do mundo. Fica só a imagem, atrás do menu e na frente do jogo (client/ui/loading.ts). */
+  /* Celular e PC: o menu aparece antes do mundo. Fica só a imagem, atrás do menu e na frente do jogo (client/ui/loading.ts). */
   #boot.fundo{z-index:1;pointer-events:none}
   #boot.fundo>*{display:none}
   #boot.done{opacity:0;pointer-events:none}
@@ -30,7 +30,7 @@
   #boot .bar i{display:block;height:100%;width:0;background:#d0a45e;transition:width .3s}
   #boot .tip{max-width:520px;min-height:3.2em;color:#8f897b;line-height:1.6;transition:opacity .5s}
   #boot .tip b{color:#e9e3d4;font-weight:600}
-</style>  <script type="module" crossorigin src="/assets/index-czVkdIMJ.js"></script>
+</style>  <script type="module" crossorigin src="/assets/index-DlPXnXCp.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/physics-3NLDVlSC.js">
 </head><body>
 <div id="boot" role="status" aria-live="polite"><div class="kicker">Vale do Cinzeiro</div><div class="logo">RES<span>CALDO</span></div><div class="bar"><i></i></div><div class="tip"></div></div>
