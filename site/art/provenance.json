@@ -95,7 +95,7 @@
       "asset": "baseball_bat",
       "source": "https://polyhaven.com/a/baseball_bat",
       "authors": {
-        "Enrique Mart\u00edn": "All"
+        "Enrique Martín": "All"
       },
       "license": "CC0-1.0"
     },
@@ -216,7 +216,7 @@
       "asset": "fire_hydrant",
       "source": "https://polyhaven.com/a/fire_hydrant",
       "authors": {
-        "Gon\u00e7alo Fel\u00edcio": "All"
+        "Gonçalo Felício": "All"
       },
       "license": "CC0-1.0"
     },
@@ -368,7 +368,7 @@
       "asset": "old_gas_mask",
       "source": "https://polyhaven.com/a/old_gas_mask",
       "authors": {
-        "Micha\u0142 Wi\u015bniewski": "All"
+        "Michał Wiśniewski": "All"
       },
       "license": "CC0-1.0"
     },
@@ -699,7 +699,7 @@
         "Rob Tuytel": "All"
       },
       "license": "CC0-1.0",
-      "note": "1k textures on models modelled for the game (geladeira, ma\u00e7aneta) in models/props/moveis-cc0.glb, KTX2 ETC1S (scripts/blender/moveis_cc0.py)"
+      "note": "1k textures on models modelled for the game (geladeira, maçaneta) in models/props/moveis-cc0.glb, KTX2 ETC1S (scripts/blender/moveis_cc0.py)"
     },
     {
       "asset": "wood_cabinet_worn_long",
@@ -710,6 +710,14 @@
       },
       "license": "CC0-1.0",
       "note": "1k textures on models modelled for the game (porta, batente) in models/props/moveis-cc0.glb, KTX2 ETC1S (scripts/blender/moveis_cc0.py)"
+    },
+    {
+      "asset": "wood_planks_grey",
+      "source": "https://polyhaven.com/a/wood_planks_grey",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "license": "CC0-1.0"
     }
   ],
   "files": [
@@ -2963,6 +2971,24 @@
       "url": "three r170 examples/jsm/libs/basis (Apache-2.0, Binomial LLC)",
       "bytes": 527333,
       "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
+    },
+    {
+      "file": "wood_planks_grey/wood_planks_grey_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_diff_1k.jpg",
+      "bytes": 228279,
+      "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8"
+    },
+    {
+      "file": "wood_planks_grey/wood_planks_grey_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_nor_gl_1k.jpg",
+      "bytes": 157419,
+      "sha256": "5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6"
+    },
+    {
+      "file": "wood_planks_grey/wood_planks_grey_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_arm_1k.jpg",
+      "bytes": 155198,
+      "sha256": "0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97"
     }
   ]
 }
