@@ -2989,6 +2989,20 @@
       "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_arm_1k.jpg",
       "bytes": 155198,
       "sha256": "0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97"
+    },
+    {
+      "file": "bolt_action_rifle_7_62/textures/bolt_action_rifle_7_62_diff_gasta_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/bolt_action_rifle_7_62/bolt_action_rifle_7_62_diff_2k.jpg",
+      "bytes": 1034557,
+      "sha256": "d8140aad458eb802e3dc07d09bbd2ce15546cabda0f5791f76171e24827052a5",
+      "note": "Derived from the CC0 bolt_action_rifle_7_62_diff_2k.jpg (Combate, 2026-12-24): darker, less saturated and grimier wood (metal pixels unchanged). Made with the Combate harness script madeira/gasta.py / aspera.py; loaded in place of the original by client/combat/viewmodel.ts RigSpec.swap."
+    },
+    {
+      "file": "bolt_action_rifle_7_62/textures/bolt_action_rifle_7_62_arm_gasta_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/bolt_action_rifle_7_62/bolt_action_rifle_7_62_arm_2k.jpg",
+      "bytes": 1073540,
+      "sha256": "7adb9ddde0471a4e6c0479ccf680ca44a4c4dd969c2f7dd055ce097dc3150200",
+      "note": "Derived from the CC0 bolt_action_rifle_7_62_arm_2k.jpg (Combate, 2026-12-24): roughness raised on the wood (worn varnish). Made with the Combate harness script madeira/gasta.py / aspera.py; loaded in place of the original by client/combat/viewmodel.ts RigSpec.swap."
     }
   ]
 }
