@@ -718,6 +718,33 @@
         "Rob Tuytel": "All"
       },
       "license": "CC0-1.0"
+    },
+    {
+      "asset": "hessian_230",
+      "source": "https://polyhaven.com/a/hessian_230",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "asset": "poly_wool_herringbone",
+      "source": "https://polyhaven.com/a/poly_wool_herringbone",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "asset": "rough_linen",
+      "source": "https://polyhaven.com/a/rough_linen",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0-1.0"
     }
   ],
   "files": [
@@ -3003,6 +3030,27 @@
       "bytes": 1073540,
       "sha256": "7adb9ddde0471a4e6c0479ccf680ca44a4c4dd969c2f7dd055ce097dc3150200",
       "note": "Derived from the CC0 bolt_action_rifle_7_62_arm_2k.jpg (Combate, 2026-12-24): roughness raised on the wood (worn varnish). Made with the Combate harness script madeira/gasta.py / aspera.py; loaded in place of the original by client/combat/viewmodel.ts RigSpec.swap."
+    },
+    {
+      "file": "cloth/linen_nor_gl_512.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_gl_1k.jpg",
+      "bytes": 57696,
+      "sha256": "d6cd9b3b79be124a5615ba983c5ebe26d5d16dc3173d7405ed9204d3410ee66b",
+      "note": "Rough Linen normal map (GL), resampled to 512 px. Woven normal tiled in metres over the ticking, the linen and the flour sack by client/world/city.ts (clothLook). Prédios, 29/12."
+    },
+    {
+      "file": "cloth/burlap_diff_256.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_diff_1k.jpg",
+      "bytes": 36061,
+      "sha256": "b75ee5723b0391fb42b37c9784b92ce2c7c7e4396e12da6289039e80e9b0314f",
+      "note": "Hessian 230 diffuse turned grey (luminance, mean 0.8) and resampled to 256 px: burlap weave as colour and bump on the rice sacks, the hue coming from the material and vertex colours. Prédios, 29/12."
+    },
+    {
+      "file": "cloth/wool_nor_gl_512.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_nor_gl_1k.jpg",
+      "bytes": 75427,
+      "sha256": "198d5eebda1614a9b3495f540dd20d10eff5cd3dc1572422cc37e37845d0179a",
+      "note": "Poly Wool Herringbone normal map (GL), resampled to 512 px, on the blankets. Prédios, 29/12."
     }
   ]
 }
