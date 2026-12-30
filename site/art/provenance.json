@@ -745,6 +745,14 @@
         "Rico Cilliers": "Processing"
       },
       "license": "CC0-1.0"
+    },
+    {
+      "asset": "humans/new/zb_* face texture, eyelids and hard hat (procedural, made in scripts/blender/characters.py)",
+      "source": "scripts/blender/characters.py (own work, generated; no external image)",
+      "authors": {
+        "Ashfall Arte 3D": "All"
+      },
+      "license": "CC0-1.0"
     }
   ],
   "files": [
