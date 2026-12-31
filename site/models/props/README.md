@@ -11,3 +11,4 @@ O material `kit_brick` do kit é provisório: no jogo ele é trocado pelo tijolo
 - `facade-kit.lights.json`: quais janelas acendem à noite (gerado por facade_kit.py).
 - `interior-kit.glb`, `interior-kit.sizes.json` (scripts/blender/interior_kit.py): móveis, escada e entulho. Original do projeto, sem material de terceiros.
 - `consumables.glb` (scripts/blender/consumables.py): cantil, ração e garrafa, com os gestos "drink" e "eat". Original do projeto, sem material de terceiros.
+- `carrinho.glb` (1024 px) e `carrinho-cel.glb` (512 px, celular) (scripts/blender/carrinho.py): carrinho de supermercado, 4 rodas em nós separados (`roda_te`, `roda_td`, `roda_fe`, `roda_fd`). Original do projeto; a textura de ferrugem é gerada por código, sem download nem material de terceiros.
